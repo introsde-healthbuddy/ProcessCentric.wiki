@@ -32,6 +32,8 @@ POST /goals/{personId} :
 
 GET /measure/history/{personId}/{mid}
 
+PUT /measure/{personId}
+
 POST /measure/{personId}
 
 // FOOD
