@@ -38,3 +38,6 @@ POST /measure/{personId}
 
 GET /food/search/{food description}
 
+// EXERCISES
+
+GET /exercises
